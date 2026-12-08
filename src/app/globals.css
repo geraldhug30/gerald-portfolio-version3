@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Rounded corners on all media and buttons by default (utility classes can still override). */
+  img,
+  video,
+  picture {
+    border-radius: 1rem;
+  }
+  button,
+  .btn {
+    border-radius: 9999px;
+  }
+
+  ::selection {
+    @apply bg-accent text-accent-content;
+  }
+
+  /* Visible keyboard focus everywhere. */
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-accent;
+  }
+
+  /* Respect visitors who ask for less motion: no smooth scroll, near-instant transitions. */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto !important;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Small monospace label, styled like a ticket or call-log field. */
+  .eyebrow {
+    @apply font-mono text-xs uppercase tracking-[0.18em] text-secondary;
+  }
+  .section {
+    @apply mx-auto w-full max-w-6xl px-5;
+  }
+}

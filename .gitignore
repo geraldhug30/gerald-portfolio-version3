@@ -1,0 +1,54 @@
+# ---- Dependencies ----
+node_modules/
+.pnp
+.pnp.js
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+
+# ---- Next.js build output ----
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# ---- Testing ----
+coverage/
+
+# ---- Environment variables (NEVER commit secrets) ----
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+!.env.example
+
+# ---- Uploaded media & temp files ----
+uploads/
+public/uploads/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ---- Logs ----
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# ---- Archives produced by `npm run package` ----
+*.zip
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ---- Deployment ----
+.vercel
